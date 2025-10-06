@@ -1,0 +1,14 @@
+C:\Users\M Tabash\Desktop\Assignment1visualp\Evenodd\Evenodd\obj\Debug\net10.0\Evenodd.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\M Tabash\Desktop\Assignment1visualp\Evenodd\Evenodd\obj\Debug\net10.0\Evenodd.AssemblyInfoInputs.cache
+C:\Users\M Tabash\Desktop\Assignment1visualp\Evenodd\Evenodd\obj\Debug\net10.0\Evenodd.AssemblyInfo.cs
+C:\Users\M Tabash\Desktop\Assignment1visualp\Evenodd\Evenodd\obj\Debug\net10.0\Evenodd.csproj.CoreCompileInputs.cache
+C:\Users\M Tabash\Desktop\Assignment1visualp\Evenodd\Evenodd\bin\Debug\net10.0\Evenodd.exe
+C:\Users\M Tabash\Desktop\Assignment1visualp\Evenodd\Evenodd\bin\Debug\net10.0\Evenodd.deps.json
+C:\Users\M Tabash\Desktop\Assignment1visualp\Evenodd\Evenodd\bin\Debug\net10.0\Evenodd.runtimeconfig.json
+C:\Users\M Tabash\Desktop\Assignment1visualp\Evenodd\Evenodd\bin\Debug\net10.0\Evenodd.dll
+C:\Users\M Tabash\Desktop\Assignment1visualp\Evenodd\Evenodd\bin\Debug\net10.0\Evenodd.pdb
+C:\Users\M Tabash\Desktop\Assignment1visualp\Evenodd\Evenodd\obj\Debug\net10.0\Evenodd.dll
+C:\Users\M Tabash\Desktop\Assignment1visualp\Evenodd\Evenodd\obj\Debug\net10.0\refint\Evenodd.dll
+C:\Users\M Tabash\Desktop\Assignment1visualp\Evenodd\Evenodd\obj\Debug\net10.0\Evenodd.pdb
+C:\Users\M Tabash\Desktop\Assignment1visualp\Evenodd\Evenodd\obj\Debug\net10.0\Evenodd.genruntimeconfig.cache
+C:\Users\M Tabash\Desktop\Assignment1visualp\Evenodd\Evenodd\obj\Debug\net10.0\ref\Evenodd.dll
